@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ENV/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Environment & Secrets
+.env
+*.local
+
+# Databases & OS
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
